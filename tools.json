@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Load current",
+    "kind": "ratio",
+    "unit": "A"
+  },
+  {
+    "name": "Power from volts amps",
+    "kind": "power",
+    "unit": "W"
+  },
+  {
+    "name": "Voltage drop",
+    "kind": "mul",
+    "unit": "V"
+  },
+  {
+    "name": "Cable resistance",
+    "kind": "resistance",
+    "unit": "\u03a9"
+  },
+  {
+    "name": "Energy use",
+    "kind": "mul",
+    "unit": "kWh"
+  },
+  {
+    "name": "Electricity cost",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Breaker headroom",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Circuit load share",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Lighting lumens",
+    "kind": "mul",
+    "unit": "lm"
+  },
+  {
+    "name": "Lux level",
+    "kind": "ratio",
+    "unit": "lx"
+  },
+  {
+    "name": "Battery runtime",
+    "kind": "ratio",
+    "unit": "h"
+  },
+  {
+    "name": "Battery capacity needed",
+    "kind": "mul",
+    "unit": "Ah"
+  },
+  {
+    "name": "Solar panel yield",
+    "kind": "mul",
+    "unit": "kWh"
+  },
+  {
+    "name": "Inverter sizing",
+    "kind": "markup",
+    "unit": "W"
+  },
+  {
+    "name": "Cable quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Conduit length",
+    "kind": "material",
+    "unit": "m"
+  },
+  {
+    "name": "Sockets estimate",
+    "kind": "material",
+    "unit": "sockets"
+  },
+  {
+    "name": "Heating element power",
+    "kind": "power",
+    "unit": "W"
+  },
+  {
+    "name": "Motor power",
+    "kind": "mul",
+    "unit": "kW"
+  },
+  {
+    "name": "Job margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  }
+]
